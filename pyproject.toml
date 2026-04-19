@@ -1,0 +1,20 @@
+[project]
+name = "cup-pour-vla"
+version = "0.1.0"
+description = "VLA application using SmolVLA to detect two cups and execute a pick-and-pour policy"
+requires-python = ">=3.10"
+dependencies = [
+    "lerobot[smolvla]>=0.5.2",
+    "torch>=2.0",
+    "opencv-python>=4.8",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "pytest",
+]
+
+[tool.ruff]
+line-length = 100
